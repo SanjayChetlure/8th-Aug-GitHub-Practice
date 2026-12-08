@@ -1,0 +1,1 @@
+print("Sample3 file created")
